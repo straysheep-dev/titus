@@ -22,7 +22,7 @@ require (
 	github.com/go-git/go-git/v5 v5.16.4
 	github.com/google/go-containerregistry v0.21.5
 	github.com/google/go-github/v57 v57.0.0
-	github.com/jackc/pgx/v5 v5.7.2
+	github.com/jackc/pgx/v5 v5.9.2
 	github.com/ledongthuc/pdf v0.0.0-20250511090121-5959a4027728
 	github.com/sabhiram/go-gitignore v0.0.0-20210923224102-525f6e181f06
 	github.com/spf13/cobra v1.10.2
